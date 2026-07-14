@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,300..700;1,300..700&family=Cormorant+Upright:wght@300;400;500;600;700&family=Dancing+Script:wght@400..700&display=swap');
+
+:root{--theme1: rgb(110, 185, 182); --theme2: rgb(255, 145, 164); --black:#3f3736; --light: #d8cabc;}
+*{ font-family: "Cormorant Upright", serif; font-weight: 800;}
+h1,h2,h3,h4,h5,.logo{ font-family: "Cormorant Infant", serif; font-weight: 900;}
+.tag{font-family: "Dancing Script", cursive;}
+
+.bg1{background-color: var(--theme1) ; color: white;}
+.bg2{background-color: var(--theme2);}
+.bg3{background-color: var(--light);}
+.fg3{color: var(--black); ;}
+.fg1{color: var(--theme1);}
+.fg2{color: var(--theme2);}
+
+.text-justify{text-align: justify;}
+a{text-decoration: none;}
+
+.banner{text-align: center;}
+.banner div{padding-block: 90px ;  background-color:rgba(110, 185, 182, 0.8);}
+.banner a{color:white}
+
+.banner{background-image: url('./../../images/images\ \(5\).png') ; background-position: center;}
+
+
+footer{background-image: url('./../../images/footer_bg.jpg') ; background-position: center;}
+.footer-layer{ background-color: rgba(110, 185, 182, 0.8);}
+.aboutbanner{background-image: url('./../../images/08_bg_01.jpg') ; background-position: center;}
